@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**taner-rdu/taner-rdu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I'm currently working on a Kubernetes QA/performance lab
+- 🌱 I'm currently learning Kubernetes internals and LangChain
+- 💬 Ask me about test automation, CI/CD, and AI-driven QA tooling
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech I work with
+Python · Playwright · TypeScript · GitHub Actions · Pulumi · Ansible · Docker · Kubernetes · Locust
+
+### 📌 Pinned projects
+- **kubernetes-qa-performance-lab**: K8s QA lab, API/perf testing, autoscaling, observability
+- **parlez**: Full-stack French practice app (FastAPI, React, DeepL, LangChain)
+- **support-issue-analyzer**: Claude Code skill for Jira triage & dev briefings
